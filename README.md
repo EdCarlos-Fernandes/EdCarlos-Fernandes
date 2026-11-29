@@ -1,58 +1,78 @@
-#### 🔭 Apaixonado por tecnologia
-<img src="https://img.shields.io/badge/Cursando-4º%20semestre%20de%20Análise%20e%20Desenvolvimento%20de%20Sistemas-FF1493?style=for-the-badge" alt="Cursando 4º semestre de Análise e Desenvolvimento de Sistemas" title="Cursando 4º semestre de Análise e Desenvolvimento de Sistemas" style="height: 25px;"> <img src="https://img.shields.io/badge/Término-10/2025-6b088b?style=for-the-badge" alt="Término em 10/2025" title="Término em 10/2025" style="height: 25px;">
-#### 🎯 Meu objetivo é ser um desenvolvedor Full-stack
-<img src="https://img.shields.io/badge/-Estudando%20Angular-808080?style=for-the-badge&logo=angular&logoColor=red&color=aliceblue" alt="Estudando Angular" title="Estudando Angular" style="height: 22px;"> <img src="https://img.shields.io/badge/-Estudando%20TypeScript-808080?style=for-the-badge&logo=typescript&logoColor=blue&color=aliceblue" alt="Estudando TypeScript" title="Estudando TypeScript" style="height: 22px;"> <img src="https://img.shields.io/badge/-Estudando%20SQL%20Server-808080?style=for-the-badge&logo=microsoftsqlserver&logoColor=black&color=aliceblue" alt="Estudando SQL Server" title="Estudando SQL Server" style="height: 22px;">
+<h1 align="left">Olá, eu sou o Ed Fernandes</h1>
 
+<p align="left">
+  <b>Desenvolvedor Full Stack</b>. Trabalho com JavaScript, PHP, Node.js e MySQL, do front-end ao banco de dados e ao servidor onde tudo fica no ar.
+</p>
 
-<div align="left">
-  <a href="https://github.com/EdCarlos-Fernandes">
-  <img height="140em" src="https://github-readme-stats.vercel.app/api?username=EdCarlos-Fernandes&show_icons=true&theme=dark" title="GitHub status"/>
-  <img height="140em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdCarlos-Fernandes&layout=compact&theme=dark" title="Linguagens utilizadas"/>
-</div>
+<p align="left">
+  <a href="https://devfernandes.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-devfernandes.com.br-e91e63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/edcarlos-fernandes"><img src="https://img.shields.io/badge/LinkedIn-edcarlos--fernandes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:edcarlosfernandes017@gmail.com"><img src="https://img.shields.io/badge/E--mail-Gmail-333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://api.whatsapp.com/send?phone=5511948773604"><img src="https://img.shields.io/badge/WhatsApp-(11)%2094877--3604-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+</p>
 
-### 👨‍💻 Ferramentas e Tecnologias
-<div>
-  <img align="center" alt="ED-HTML" width="35" title="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="ED-CSS" width="35" title="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="ED-Bootstrap" width="35" title="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
-  <img align="center" alt="ED-Js" width="35" title="Javascript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="ED-Ts" width="35" title="Typescript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-  <img align="center" alt="ED-Angular" width="35" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" />
-  <img align="center" alt="ED-SQL_Server" width="35" title="SQL Server" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" />
-  <img align="center" alt="ED-Git" width="35" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img align="center" alt="ED-PHP" width="35" title="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img align="center" alt="ED-Node.js" width="35" title="Node.JS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="ED-WebStorm" width="35" title="Webstorm" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" />
-  <img align="center" alt="ED-VSCode" width="35" title="VSCode" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg">
+- 🎓 Último semestre de **Análise e Desenvolvimento de Sistemas** na UNINOVE.
+- 💼 Desenvolvi como freelancer uma **plataforma de delivery para várias lojas**, com painel administrativo e pagamento via PIX e Mercado Pago.
+- 🕹️ Criei e mantenho no ar o **[CorpIsle](https://corpisle.com.br)**, um jogo multiplayer em Node.js e MariaDB, no meu próprio servidor Linux.
+- 📫 **Aberto a vagas de desenvolvimento.** O jeito mais rápido de falar comigo é pelo WhatsApp.
 
-</div>
+### 🚀 Projetos em destaque
 
-### 🏆 troféus
-<img src="https://github-profile-trophy.vercel.app/?username=EdCarlos-Fernandes&theme=dark&column=7" height="150" title="Troféus"/>
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [**CorpIsle**](https://corpisle.com.br) | Jogo de empresas multiplayer no navegador, com mercado de oferta e procura e testes automatizados | Node.js, Fastify, MariaDB, JavaScript |
+| [**BR Delivery**](https://github.com/EdCarlos-Fernandes/APP-Delivery) | Plataforma de delivery para várias lojas (freelance): loja, painel do lojista, administração e afiliados | PHP, MySQL, jQuery, Bootstrap |
+| [**Sobrinhos.com**](https://github.com/EdCarlos-Fernandes/sobrinhos) | Portal de vagas criado do zero, com currículo, notícias e recuperação de senha por e-mail | PHP, MySQL, PHPMailer |
+| [**Sistema de login**](https://github.com/EdCarlos-Fernandes/sistema-de-login-completo) | Login seguro (bcrypt, CSRF, token de sessão) com painel de finanças | PHP, PDO, MySQL, Chart.js |
+| [**Portfólio**](https://github.com/EdCarlos-Fernandes/portifolio-dashboard) | Painel com 19 projetos, 14 para testar direto na página, gráficos e certificados | HTML, CSS, JavaScript |
 
-### 📶 Contato
-<div> 
-  <a href = "https://mail.google.com/mail/?view=cm&fs=1&to=edcarlosfernandes017@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="e-mail" title="e-mail">
-  </a>
-  <a href="https://www.linkedin.com/in/edcarlos-fernandes" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" title="linkedin">
-  </a>
-  <a href="https://api.whatsapp.com/send?phone=5511910276204" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank" alt="Whatsapp" title="Whatsapp">
-  </a>
-</div>
+Todos os projetos, vários para testar online: **[devfernandes.com.br](https://devfernandes.com.br/#projetos)**
 
-<img src="https://github.com/EdCarlos-Fernandes/EdCarlos-Fernandes/blob/main/ed-snake.svg" alt="joguinho snake">
+### 🛠️ Tecnologias
 
+**Front-end**<br>
+<img align="center" alt="HTML5" title="HTML5" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+<img align="center" alt="CSS3" title="CSS3" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+<img align="center" alt="JavaScript" title="JavaScript" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+<img align="center" alt="TypeScript" title="TypeScript" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+<img align="center" alt="Angular" title="Angular" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg">
+<img align="center" alt="Bootstrap" title="Bootstrap" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
+<img align="center" alt="jQuery" title="jQuery" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg">
 
+**Back-end e banco de dados**<br>
+<img align="center" alt="PHP" title="PHP" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
+<img align="center" alt="Node.js" title="Node.js" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+<img align="center" alt="MySQL" title="MySQL" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+<img align="center" alt="MariaDB" title="MariaDB" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg">
+<img align="center" alt="SQL Server" title="SQL Server" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg">
 
-<div align="center">
-  <p align="center">
-    <b>Visitantes</b>
-  </p>
-  
-  <p align="center">
-    <img align="center" src="https://komarev.com/ghpvc/?username=EdCarlos-Fernandes&color=blueviolet&style=flat-square" alt="Profile views"/>
-  </p> 
-</div>
+**Servidor e ferramentas**<br>
+<img align="center" alt="Linux" title="Linux" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
+<img align="center" alt="Apache" title="Apache" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg">
+<img align="center" alt="Git" title="Git" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+<img align="center" alt="VS Code" title="VS Code" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+<img align="center" alt="WebStorm" title="WebStorm" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg">
+
+### 🎓 Formação
+
+| | |
+|---|---|
+| **Análise e Desenvolvimento de Sistemas**, UNINOVE | Último semestre |
+| **Formação Front-End**, Alura (115 h) | Concluída |
+| **Microsoft SQL Server 2022**, Alura (79 h) | Concluída |
+| **Explore o framework Angular**, Alura (55 h) | Concluída |
+
+Mais 13 cursos com certificado, todos com link de validação no [portfólio](https://devfernandes.com.br/#certificados).
+
+### 📊 Estatísticas
+
+<p align="left">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=EdCarlos-Fernandes&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdCarlos-Fernandes&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas">
+</p>
+
+<img src="https://raw.githubusercontent.com/EdCarlos-Fernandes/EdCarlos-Fernandes/main/ed-snake.svg" alt="Cobrinha andando pelas contribuições">
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=EdCarlos-Fernandes&color=e91e63&style=flat-square&label=Visitas" alt="Visitas ao perfil">
+</p>
