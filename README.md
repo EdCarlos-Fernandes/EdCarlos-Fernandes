@@ -31,27 +31,16 @@ Todos os projetos, vários para testar online: **[devfernandes.com.br](https://d
 ### 🛠️ Tecnologias
 
 **Front-end**<br>
-<img align="center" alt="HTML5" title="HTML5" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-<img align="center" alt="CSS3" title="CSS3" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-<img align="center" alt="JavaScript" title="JavaScript" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-<img align="center" alt="TypeScript" title="TypeScript" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-<img align="center" alt="Angular" title="Angular" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg">
-<img align="center" alt="Bootstrap" title="Bootstrap" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
-<img align="center" alt="jQuery" title="jQuery" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap,jquery&perline=10" alt="HTML, CSS, JavaScript, TypeScript, Angular, Bootstrap e jQuery">
 
 **Back-end e banco de dados**<br>
-<img align="center" alt="PHP" title="PHP" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
-<img align="center" alt="Node.js" title="Node.js" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-<img align="center" alt="MySQL" title="MySQL" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
-<img align="center" alt="MariaDB" title="MariaDB" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg">
-<img align="center" alt="SQL Server" title="SQL Server" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg">
+<img src="https://skillicons.dev/icons?i=php,nodejs,mysql&perline=10" alt="PHP, Node.js e MySQL">
+<img align="top" src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
+<img align="top" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
 
 **Servidor e ferramentas**<br>
-<img align="center" alt="Linux" title="Linux" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
-<img align="center" alt="Apache" title="Apache" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg">
-<img align="center" alt="Git" title="Git" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-<img align="center" alt="VS Code" title="VS Code" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-<img align="center" alt="WebStorm" title="WebStorm" width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg">
+<img src="https://skillicons.dev/icons?i=linux,git,vscode,webstorm&perline=10" alt="Linux, Git, VS Code e WebStorm">
+<img align="top" src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache">
 
 ### 🎓 Formação
 
